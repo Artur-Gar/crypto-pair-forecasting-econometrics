@@ -1,0 +1,1065 @@
+{
+  "run_name": "run_pairs_08062024_default",
+  "quote_asset": "USDT",
+  "filtered_assets": [
+    "ADAUSDT",
+    "ALGOUSDT",
+    "ANKRUSDT",
+    "ARDRUSDT",
+    "ARPAUSDT",
+    "ATOMUSDT",
+    "BANDUSDT",
+    "BATUSDT",
+    "BCHUSDT",
+    "BNBUSDT",
+    "BNTUSDT",
+    "BTCUSDT",
+    "CELRUSDT",
+    "CHRUSDT",
+    "CHZUSDT",
+    "COSUSDT",
+    "COTIUSDT",
+    "CTSIUSDT",
+    "CTXCUSDT",
+    "DASHUSDT",
+    "DATAUSDT",
+    "DENTUSDT",
+    "DOCKUSDT",
+    "DOGEUSDT",
+    "DUSKUSDT",
+    "ENJUSDT",
+    "EOSUSDT",
+    "ETCUSDT",
+    "ETHUSDT",
+    "EURUSDT",
+    "FETUSDT",
+    "FTMUSDT",
+    "FUNUSDT",
+    "HBARUSDT",
+    "HIVEUSDT",
+    "HOTUSDT",
+    "ICXUSDT",
+    "IOSTUSDT",
+    "IOTAUSDT",
+    "IOTXUSDT",
+    "KAVAUSDT",
+    "LINKUSDT",
+    "LSKUSDT",
+    "LTCUSDT",
+    "LTOUSDT",
+    "MATICUSDT",
+    "MBLUSDT",
+    "MDTUSDT",
+    "MTLUSDT",
+    "NEOUSDT",
+    "NKNUSDT",
+    "NULSUSDT",
+    "OGNUSDT",
+    "OMGUSDT",
+    "ONEUSDT",
+    "ONGUSDT",
+    "ONTUSDT",
+    "QTUMUSDT",
+    "RENUSDT",
+    "RLCUSDT",
+    "RVNUSDT",
+    "STPTUSDT",
+    "STXUSDT",
+    "TFUELUSDT",
+    "THETAUSDT",
+    "TROYUSDT",
+    "TRXUSDT",
+    "VETUSDT",
+    "VITEUSDT",
+    "WANUSDT",
+    "WAVESUSDT",
+    "WINUSDT",
+    "WRXUSDT",
+    "XLMUSDT",
+    "XRPUSDT",
+    "XTZUSDT",
+    "ZECUSDT",
+    "ZILUSDT",
+    "ZRXUSDT"
+  ],
+  "clustering": {
+    "method": "rolling_correlation_threshold_consensus_hierarchical",
+    "outlier_fraction": 0.05,
+    "linkage_method": "complete",
+    "rolling_window_days": 180,
+    "rolling_step_days": 2,
+    "rolling_min_correlation_candidates": [
+      0.2,
+      0.21,
+      0.22,
+      0.23,
+      0.24,
+      0.25,
+      0.26,
+      0.27,
+      0.28,
+      0.29,
+      0.3,
+      0.31,
+      0.32,
+      0.33,
+      0.34,
+      0.35,
+      0.36,
+      0.37,
+      0.38,
+      0.39,
+      0.4,
+      0.41,
+      0.42,
+      0.43,
+      0.44,
+      0.45,
+      0.46,
+      0.47,
+      0.48,
+      0.49,
+      0.5,
+      0.51,
+      0.52,
+      0.53,
+      0.54,
+      0.55,
+      0.56,
+      0.57,
+      0.58,
+      0.59,
+      0.6
+    ],
+    "rolling_min_correlation": 0.4,
+    "rolling_distance_cut": 1.0954451150103321,
+    "rolling_threshold_selection_method": "dynamic_consistency_between_correlation_matrix_changes_and_cluster_partition_changes",
+    "rolling_threshold_diagnostics": [
+      {
+        "min_correlation": 0.2,
+        "distance_cut": 1.2649110640673518,
+        "dynamic_consistency": 0.1634190985751445,
+        "average_clusters_per_window": 2.8629032258064515,
+        "median_clusters_per_window": 2.0,
+        "average_min_cluster_size": 28.778225806451612,
+        "average_largest_cluster_size": 66.07056451612904,
+        "selected": false
+      },
+      {
+        "min_correlation": 0.21,
+        "distance_cut": 1.2569805089976536,
+        "dynamic_consistency": 0.15045745279972303,
+        "average_clusters_per_window": 3.0463709677419355,
+        "median_clusters_per_window": 3.0,
+        "average_min_cluster_size": 26.64717741935484,
+        "average_largest_cluster_size": 65.37701612903226,
+        "selected": false
+      },
+      {
+        "min_correlation": 0.22,
+        "distance_cut": 1.2489995996796797,
+        "dynamic_consistency": 0.16246349614989078,
+        "average_clusters_per_window": 3.2963709677419355,
+        "median_clusters_per_window": 3.0,
+        "average_min_cluster_size": 24.233870967741936,
+        "average_largest_cluster_size": 64.30040322580645,
+        "selected": false
+      },
+      {
+        "min_correlation": 0.23,
+        "distance_cut": 1.2409673645990857,
+        "dynamic_consistency": 0.14789888288534547,
+        "average_clusters_per_window": 3.5161290322580645,
+        "median_clusters_per_window": 3.0,
+        "average_min_cluster_size": 19.56048387096774,
+        "average_largest_cluster_size": 63.63911290322581,
+        "selected": false
+      },
+      {
+        "min_correlation": 0.24,
+        "distance_cut": 1.2328828005937953,
+        "dynamic_consistency": 0.11685045304724796,
+        "average_clusters_per_window": 3.7641129032258065,
+        "median_clusters_per_window": 3.0,
+        "average_min_cluster_size": 15.875,
+        "average_largest_cluster_size": 62.45564516129032,
+        "selected": false
+      },
+      {
+        "min_correlation": 0.25,
+        "distance_cut": 1.224744871391589,
+        "dynamic_consistency": 0.0773727595269395,
+        "average_clusters_per_window": 4.056451612903226,
+        "median_clusters_per_window": 3.0,
+        "average_min_cluster_size": 11.288306451612904,
+        "average_largest_cluster_size": 61.090725806451616,
+        "selected": false
+      },
+      {
+        "min_correlation": 0.26,
+        "distance_cut": 1.2165525060596438,
+        "dynamic_consistency": 0.09324523126623249,
+        "average_clusters_per_window": 4.330645161290323,
+        "median_clusters_per_window": 4.0,
+        "average_min_cluster_size": 8.574596774193548,
+        "average_largest_cluster_size": 60.05846774193548,
+        "selected": false
+      },
+      {
+        "min_correlation": 0.27,
+        "distance_cut": 1.2083045973594573,
+        "dynamic_consistency": 0.10634937885981431,
+        "average_clusters_per_window": 4.639112903225806,
+        "median_clusters_per_window": 4.0,
+        "average_min_cluster_size": 8.04233870967742,
+        "average_largest_cluster_size": 59.01411290322581,
+        "selected": false
+      },
+      {
+        "min_correlation": 0.28,
+        "distance_cut": 1.2,
+        "dynamic_consistency": 0.12861760054831392,
+        "average_clusters_per_window": 4.981854838709677,
+        "median_clusters_per_window": 4.0,
+        "average_min_cluster_size": 6.661290322580645,
+        "average_largest_cluster_size": 57.96975806451613,
+        "selected": false
+      },
+      {
+        "min_correlation": 0.29,
+        "distance_cut": 1.1916375287812984,
+        "dynamic_consistency": 0.14163297974304687,
+        "average_clusters_per_window": 5.262096774193548,
+        "median_clusters_per_window": 4.0,
+        "average_min_cluster_size": 5.266129032258065,
+        "average_largest_cluster_size": 57.145161290322584,
+        "selected": false
+      },
+      {
+        "min_correlation": 0.3,
+        "distance_cut": 1.1832159566199232,
+        "dynamic_consistency": 0.1406033806450744,
+        "average_clusters_per_window": 5.631048387096774,
+        "median_clusters_per_window": 5.0,
+        "average_min_cluster_size": 4.461693548387097,
+        "average_largest_cluster_size": 55.45967741935484,
+        "selected": false
+      },
+      {
+        "min_correlation": 0.31,
+        "distance_cut": 1.174734012447073,
+        "dynamic_consistency": 0.13455991654762225,
+        "average_clusters_per_window": 6.012096774193548,
+        "median_clusters_per_window": 5.0,
+        "average_min_cluster_size": 3.6875,
+        "average_largest_cluster_size": 54.056451612903224,
+        "selected": false
+      },
+      {
+        "min_correlation": 0.32,
+        "distance_cut": 1.16619037896906,
+        "dynamic_consistency": 0.12995960245078003,
+        "average_clusters_per_window": 6.387096774193548,
+        "median_clusters_per_window": 6.0,
+        "average_min_cluster_size": 3.1794354838709675,
+        "average_largest_cluster_size": 53.26008064516129,
+        "selected": false
+      },
+      {
+        "min_correlation": 0.33,
+        "distance_cut": 1.1575836902790224,
+        "dynamic_consistency": 0.13180571907338035,
+        "average_clusters_per_window": 6.790322580645161,
+        "median_clusters_per_window": 6.0,
+        "average_min_cluster_size": 2.782258064516129,
+        "average_largest_cluster_size": 52.33064516129032,
+        "selected": false
+      },
+      {
+        "min_correlation": 0.34,
+        "distance_cut": 1.1489125293076057,
+        "dynamic_consistency": 0.14030820171463385,
+        "average_clusters_per_window": 7.157258064516129,
+        "median_clusters_per_window": 6.0,
+        "average_min_cluster_size": 2.725806451612903,
+        "average_largest_cluster_size": 51.270161290322584,
+        "selected": false
+      },
+      {
+        "min_correlation": 0.35,
+        "distance_cut": 1.140175425099138,
+        "dynamic_consistency": 0.15344519612127344,
+        "average_clusters_per_window": 7.659274193548387,
+        "median_clusters_per_window": 7.0,
+        "average_min_cluster_size": 2.6975806451612905,
+        "average_largest_cluster_size": 50.21370967741935,
+        "selected": false
+      },
+      {
+        "min_correlation": 0.36,
+        "distance_cut": 1.131370849898476,
+        "dynamic_consistency": 0.15372954692371948,
+        "average_clusters_per_window": 8.173387096774194,
+        "median_clusters_per_window": 8.0,
+        "average_min_cluster_size": 2.056451612903226,
+        "average_largest_cluster_size": 49.256048387096776,
+        "selected": false
+      },
+      {
+        "min_correlation": 0.37,
+        "distance_cut": 1.1224972160321824,
+        "dynamic_consistency": 0.18536803276248712,
+        "average_clusters_per_window": 8.701612903225806,
+        "median_clusters_per_window": 8.0,
+        "average_min_cluster_size": 1.689516129032258,
+        "average_largest_cluster_size": 48.016129032258064,
+        "selected": false
+      },
+      {
+        "min_correlation": 0.38,
+        "distance_cut": 1.1135528725660044,
+        "dynamic_consistency": 0.17853144682776048,
+        "average_clusters_per_window": 9.215725806451612,
+        "median_clusters_per_window": 8.0,
+        "average_min_cluster_size": 1.653225806451613,
+        "average_largest_cluster_size": 46.98790322580645,
+        "selected": false
+      },
+      {
+        "min_correlation": 0.39,
+        "distance_cut": 1.104536101718726,
+        "dynamic_consistency": 0.17690312537285685,
+        "average_clusters_per_window": 9.903225806451612,
+        "median_clusters_per_window": 9.0,
+        "average_min_cluster_size": 1.465725806451613,
+        "average_largest_cluster_size": 45.796370967741936,
+        "selected": false
+      },
+      {
+        "min_correlation": 0.4,
+        "distance_cut": 1.0954451150103321,
+        "dynamic_consistency": 0.19691792872174596,
+        "average_clusters_per_window": 10.550403225806452,
+        "median_clusters_per_window": 10.0,
+        "average_min_cluster_size": 1.2036290322580645,
+        "average_largest_cluster_size": 44.86491935483871,
+        "selected": true
+      },
+      {
+        "min_correlation": 0.41,
+        "distance_cut": 1.0862780491200217,
+        "dynamic_consistency": 0.19119740394698403,
+        "average_clusters_per_window": 11.161290322580646,
+        "median_clusters_per_window": 11.0,
+        "average_min_cluster_size": 1.1713709677419355,
+        "average_largest_cluster_size": 43.84879032258065,
+        "selected": false
+      },
+      {
+        "min_correlation": 0.42,
+        "distance_cut": 1.077032961426901,
+        "dynamic_consistency": 0.18910406889904338,
+        "average_clusters_per_window": 11.810483870967742,
+        "median_clusters_per_window": 11.0,
+        "average_min_cluster_size": 1.1451612903225807,
+        "average_largest_cluster_size": 42.667338709677416,
+        "selected": false
+      },
+      {
+        "min_correlation": 0.43,
+        "distance_cut": 1.0677078252031311,
+        "dynamic_consistency": 0.1632280625674523,
+        "average_clusters_per_window": 12.439516129032258,
+        "median_clusters_per_window": 12.0,
+        "average_min_cluster_size": 1.1028225806451613,
+        "average_largest_cluster_size": 41.29435483870968,
+        "selected": false
+      },
+      {
+        "min_correlation": 0.44,
+        "distance_cut": 1.0583005244258363,
+        "dynamic_consistency": 0.14473379448892354,
+        "average_clusters_per_window": 13.161290322580646,
+        "median_clusters_per_window": 13.0,
+        "average_min_cluster_size": 1.064516129032258,
+        "average_largest_cluster_size": 40.270161290322584,
+        "selected": false
+      },
+      {
+        "min_correlation": 0.45,
+        "distance_cut": 1.0488088481701516,
+        "dynamic_consistency": 0.12332744961380547,
+        "average_clusters_per_window": 14.022177419354838,
+        "median_clusters_per_window": 13.0,
+        "average_min_cluster_size": 1.030241935483871,
+        "average_largest_cluster_size": 39.39717741935484,
+        "selected": false
+      },
+      {
+        "min_correlation": 0.46,
+        "distance_cut": 1.0392304845413265,
+        "dynamic_consistency": 0.13870337779182987,
+        "average_clusters_per_window": 14.993951612903226,
+        "median_clusters_per_window": 14.0,
+        "average_min_cluster_size": 1.0201612903225807,
+        "average_largest_cluster_size": 38.04838709677419,
+        "selected": false
+      },
+      {
+        "min_correlation": 0.47,
+        "distance_cut": 1.0295630140987,
+        "dynamic_consistency": 0.1239541980941997,
+        "average_clusters_per_window": 15.862903225806452,
+        "median_clusters_per_window": 14.0,
+        "average_min_cluster_size": 1.0060483870967742,
+        "average_largest_cluster_size": 36.92741935483871,
+        "selected": false
+      },
+      {
+        "min_correlation": 0.48,
+        "distance_cut": 1.019803902718557,
+        "dynamic_consistency": 0.1347842460111579,
+        "average_clusters_per_window": 16.776209677419356,
+        "median_clusters_per_window": 15.0,
+        "average_min_cluster_size": 1.0,
+        "average_largest_cluster_size": 36.01008064516129,
+        "selected": false
+      },
+      {
+        "min_correlation": 0.49,
+        "distance_cut": 1.0099504938362078,
+        "dynamic_consistency": 0.12308368449569326,
+        "average_clusters_per_window": 17.701612903225808,
+        "median_clusters_per_window": 16.0,
+        "average_min_cluster_size": 1.0,
+        "average_largest_cluster_size": 35.225806451612904,
+        "selected": false
+      },
+      {
+        "min_correlation": 0.5,
+        "distance_cut": 1.0,
+        "dynamic_consistency": 0.127121941906073,
+        "average_clusters_per_window": 18.600806451612904,
+        "median_clusters_per_window": 17.0,
+        "average_min_cluster_size": 1.0,
+        "average_largest_cluster_size": 34.41532258064516,
+        "selected": false
+      },
+      {
+        "min_correlation": 0.51,
+        "distance_cut": 0.9899494936611666,
+        "dynamic_consistency": 0.12491263495612318,
+        "average_clusters_per_window": 19.590725806451612,
+        "median_clusters_per_window": 18.0,
+        "average_min_cluster_size": 1.0,
+        "average_largest_cluster_size": 33.207661290322584,
+        "selected": false
+      },
+      {
+        "min_correlation": 0.52,
+        "distance_cut": 0.9797958971132712,
+        "dynamic_consistency": 0.1167266495055063,
+        "average_clusters_per_window": 20.580645161290324,
+        "median_clusters_per_window": 19.0,
+        "average_min_cluster_size": 1.0,
+        "average_largest_cluster_size": 32.381048387096776,
+        "selected": false
+      },
+      {
+        "min_correlation": 0.53,
+        "distance_cut": 0.9695359714832658,
+        "dynamic_consistency": 0.10254063962027422,
+        "average_clusters_per_window": 21.705645161290324,
+        "median_clusters_per_window": 19.0,
+        "average_min_cluster_size": 1.0,
+        "average_largest_cluster_size": 31.173387096774192,
+        "selected": false
+      },
+      {
+        "min_correlation": 0.54,
+        "distance_cut": 0.9591663046625438,
+        "dynamic_consistency": 0.060085100471506565,
+        "average_clusters_per_window": 22.719758064516128,
+        "median_clusters_per_window": 20.0,
+        "average_min_cluster_size": 1.0,
+        "average_largest_cluster_size": 29.947580645161292,
+        "selected": false
+      },
+      {
+        "min_correlation": 0.55,
+        "distance_cut": 0.9486832980505138,
+        "dynamic_consistency": 0.0812953908145575,
+        "average_clusters_per_window": 23.649193548387096,
+        "median_clusters_per_window": 21.0,
+        "average_min_cluster_size": 1.0,
+        "average_largest_cluster_size": 29.034274193548388,
+        "selected": false
+      },
+      {
+        "min_correlation": 0.56,
+        "distance_cut": 0.9380831519646858,
+        "dynamic_consistency": 0.08447389242292613,
+        "average_clusters_per_window": 24.778225806451612,
+        "median_clusters_per_window": 23.0,
+        "average_min_cluster_size": 1.0,
+        "average_largest_cluster_size": 27.9375,
+        "selected": false
+      },
+      {
+        "min_correlation": 0.57,
+        "distance_cut": 0.9273618495495705,
+        "dynamic_consistency": 0.07616267850880874,
+        "average_clusters_per_window": 25.943548387096776,
+        "median_clusters_per_window": 24.0,
+        "average_min_cluster_size": 1.0,
+        "average_largest_cluster_size": 26.864919354838708,
+        "selected": false
+      },
+      {
+        "min_correlation": 0.58,
+        "distance_cut": 0.9165151389911681,
+        "dynamic_consistency": 0.07895268814573492,
+        "average_clusters_per_window": 26.967741935483872,
+        "median_clusters_per_window": 25.5,
+        "average_min_cluster_size": 1.0,
+        "average_largest_cluster_size": 25.953629032258064,
+        "selected": false
+      },
+      {
+        "min_correlation": 0.59,
+        "distance_cut": 0.9055385138137417,
+        "dynamic_consistency": 0.07897289015648869,
+        "average_clusters_per_window": 28.098790322580644,
+        "median_clusters_per_window": 27.0,
+        "average_min_cluster_size": 1.0,
+        "average_largest_cluster_size": 24.774193548387096,
+        "selected": false
+      },
+      {
+        "min_correlation": 0.6,
+        "distance_cut": 0.8944271909999159,
+        "dynamic_consistency": 0.07321847911901651,
+        "average_clusters_per_window": 29.256048387096776,
+        "median_clusters_per_window": 28.0,
+        "average_min_cluster_size": 1.0,
+        "average_largest_cluster_size": 23.951612903225808,
+        "selected": false
+      }
+    ],
+    "candidate_taus": [
+      0.5,
+      0.55,
+      0.6,
+      0.65,
+      0.7
+    ],
+    "selected_tau": 0.5,
+    "selected_distance_cut": 0.5,
+    "minimum_retained_cluster_size": 4,
+    "correlation_method": "pearson",
+    "rolling_distance_formula": "sqrt(2 * (1 - rho_ij))",
+    "consensus_distance_formula": "1 - co_clustering_stability",
+    "outlier_removed_assets": [
+      "BANDUSDT",
+      "EURUSDT",
+      "MATICUSDT"
+    ],
+    "selected_consensus_cluster_distribution": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      3,
+      1,
+      1,
+      1,
+      1,
+      1,
+      2,
+      4,
+      1,
+      1,
+      1,
+      1,
+      2,
+      1,
+      3,
+      6,
+      12,
+      16,
+      1,
+      2,
+      4,
+      1,
+      1
+    ],
+    "retained_cluster_ids": [
+      17,
+      25,
+      26,
+      27,
+      30
+    ],
+    "retained_cluster_distribution": [
+      4,
+      6,
+      12,
+      16,
+      4
+    ],
+    "selected_cluster_details": [
+      {
+        "cluster": 1,
+        "n_assets": 1,
+        "min_pairwise_stability": NaN,
+        "average_internal_stability": NaN,
+        "retained_for_downstream_models": false,
+        "assets": "DATAUSDT"
+      },
+      {
+        "cluster": 2,
+        "n_assets": 1,
+        "min_pairwise_stability": NaN,
+        "average_internal_stability": NaN,
+        "retained_for_downstream_models": false,
+        "assets": "FETUSDT"
+      },
+      {
+        "cluster": 3,
+        "n_assets": 1,
+        "min_pairwise_stability": NaN,
+        "average_internal_stability": NaN,
+        "retained_for_downstream_models": false,
+        "assets": "MDTUSDT"
+      },
+      {
+        "cluster": 4,
+        "n_assets": 1,
+        "min_pairwise_stability": NaN,
+        "average_internal_stability": NaN,
+        "retained_for_downstream_models": false,
+        "assets": "COSUSDT"
+      },
+      {
+        "cluster": 5,
+        "n_assets": 1,
+        "min_pairwise_stability": NaN,
+        "average_internal_stability": NaN,
+        "retained_for_downstream_models": false,
+        "assets": "CTXCUSDT"
+      },
+      {
+        "cluster": 6,
+        "n_assets": 1,
+        "min_pairwise_stability": NaN,
+        "average_internal_stability": NaN,
+        "retained_for_downstream_models": false,
+        "assets": "NULSUSDT"
+      },
+      {
+        "cluster": 7,
+        "n_assets": 1,
+        "min_pairwise_stability": NaN,
+        "average_internal_stability": NaN,
+        "retained_for_downstream_models": false,
+        "assets": "TROYUSDT"
+      },
+      {
+        "cluster": 8,
+        "n_assets": 1,
+        "min_pairwise_stability": NaN,
+        "average_internal_stability": NaN,
+        "retained_for_downstream_models": false,
+        "assets": "MTLUSDT"
+      },
+      {
+        "cluster": 9,
+        "n_assets": 1,
+        "min_pairwise_stability": NaN,
+        "average_internal_stability": NaN,
+        "retained_for_downstream_models": false,
+        "assets": "ONGUSDT"
+      },
+      {
+        "cluster": 10,
+        "n_assets": 3,
+        "min_pairwise_stability": 0.5766129032258065,
+        "average_internal_stability": 0.6323924731182796,
+        "retained_for_downstream_models": false,
+        "assets": "ARDRUSDT, HIVEUSDT, STPTUSDT"
+      },
+      {
+        "cluster": 11,
+        "n_assets": 1,
+        "min_pairwise_stability": NaN,
+        "average_internal_stability": NaN,
+        "retained_for_downstream_models": false,
+        "assets": "MBLUSDT"
+      },
+      {
+        "cluster": 12,
+        "n_assets": 1,
+        "min_pairwise_stability": NaN,
+        "average_internal_stability": NaN,
+        "retained_for_downstream_models": false,
+        "assets": "LTOUSDT"
+      },
+      {
+        "cluster": 13,
+        "n_assets": 1,
+        "min_pairwise_stability": NaN,
+        "average_internal_stability": NaN,
+        "retained_for_downstream_models": false,
+        "assets": "WANUSDT"
+      },
+      {
+        "cluster": 14,
+        "n_assets": 1,
+        "min_pairwise_stability": NaN,
+        "average_internal_stability": NaN,
+        "retained_for_downstream_models": false,
+        "assets": "NKNUSDT"
+      },
+      {
+        "cluster": 15,
+        "n_assets": 1,
+        "min_pairwise_stability": NaN,
+        "average_internal_stability": NaN,
+        "retained_for_downstream_models": false,
+        "assets": "RLCUSDT"
+      },
+      {
+        "cluster": 16,
+        "n_assets": 2,
+        "min_pairwise_stability": 0.5201612903225806,
+        "average_internal_stability": 0.5201612903225806,
+        "retained_for_downstream_models": false,
+        "assets": "OGNUSDT, VITEUSDT"
+      },
+      {
+        "cluster": 17,
+        "n_assets": 4,
+        "min_pairwise_stability": 0.5443548387096774,
+        "average_internal_stability": 0.6448252688172043,
+        "retained_for_downstream_models": true,
+        "assets": "CHRUSDT, CHZUSDT, TFUELUSDT, THETAUSDT"
+      },
+      {
+        "cluster": 18,
+        "n_assets": 1,
+        "min_pairwise_stability": NaN,
+        "average_internal_stability": NaN,
+        "retained_for_downstream_models": false,
+        "assets": "ANKRUSDT"
+      },
+      {
+        "cluster": 19,
+        "n_assets": 1,
+        "min_pairwise_stability": NaN,
+        "average_internal_stability": NaN,
+        "retained_for_downstream_models": false,
+        "assets": "DUSKUSDT"
+      },
+      {
+        "cluster": 20,
+        "n_assets": 1,
+        "min_pairwise_stability": NaN,
+        "average_internal_stability": NaN,
+        "retained_for_downstream_models": false,
+        "assets": "WAVESUSDT"
+      },
+      {
+        "cluster": 21,
+        "n_assets": 1,
+        "min_pairwise_stability": NaN,
+        "average_internal_stability": NaN,
+        "retained_for_downstream_models": false,
+        "assets": "FUNUSDT"
+      },
+      {
+        "cluster": 22,
+        "n_assets": 2,
+        "min_pairwise_stability": 0.5766129032258065,
+        "average_internal_stability": 0.5766129032258065,
+        "retained_for_downstream_models": false,
+        "assets": "ARPAUSDT, DOCKUSDT"
+      },
+      {
+        "cluster": 23,
+        "n_assets": 1,
+        "min_pairwise_stability": NaN,
+        "average_internal_stability": NaN,
+        "retained_for_downstream_models": false,
+        "assets": "IOTXUSDT"
+      },
+      {
+        "cluster": 24,
+        "n_assets": 3,
+        "min_pairwise_stability": 0.5705645161290323,
+        "average_internal_stability": 0.6129032258064516,
+        "retained_for_downstream_models": false,
+        "assets": "ICXUSDT, LSKUSDT, ZILUSDT"
+      },
+      {
+        "cluster": 25,
+        "n_assets": 6,
+        "min_pairwise_stability": 0.5383064516129032,
+        "average_internal_stability": 0.6870967741935484,
+        "retained_for_downstream_models": true,
+        "assets": "ALGOUSDT, ATOMUSDT, BATUSDT, KAVAUSDT, RENUSDT, ZRXUSDT"
+      },
+      {
+        "cluster": 26,
+        "n_assets": 12,
+        "min_pairwise_stability": 0.5987903225806451,
+        "average_internal_stability": 0.7676564027370478,
+        "retained_for_downstream_models": true,
+        "assets": "BCHUSDT, DASHUSDT, EOSUSDT, ETCUSDT, IOTAUSDT, LTCUSDT, NEOUSDT, OMGUSDT, ONTUSDT, QTUMUSDT, XTZUSDT, ZECUSDT"
+      },
+      {
+        "cluster": 27,
+        "n_assets": 16,
+        "min_pairwise_stability": 0.5040322580645161,
+        "average_internal_stability": 0.6363071236559139,
+        "retained_for_downstream_models": true,
+        "assets": "BNBUSDT, BNTUSDT, BTCUSDT, CELRUSDT, COTIUSDT, DENTUSDT, ENJUSDT, ETHUSDT, FTMUSDT, HBARUSDT, HOTUSDT, IOSTUSDT, LINKUSDT, ONEUSDT, RVNUSDT, VETUSDT"
+      },
+      {
+        "cluster": 28,
+        "n_assets": 1,
+        "min_pairwise_stability": NaN,
+        "average_internal_stability": NaN,
+        "retained_for_downstream_models": false,
+        "assets": "CTSIUSDT"
+      },
+      {
+        "cluster": 29,
+        "n_assets": 2,
+        "min_pairwise_stability": 0.6653225806451613,
+        "average_internal_stability": 0.6653225806451613,
+        "retained_for_downstream_models": false,
+        "assets": "TRXUSDT, WINUSDT"
+      },
+      {
+        "cluster": 30,
+        "n_assets": 4,
+        "min_pairwise_stability": 0.5524193548387096,
+        "average_internal_stability": 0.6646505376344086,
+        "retained_for_downstream_models": true,
+        "assets": "ADAUSDT, DOGEUSDT, XLMUSDT, XRPUSDT"
+      },
+      {
+        "cluster": 31,
+        "n_assets": 1,
+        "min_pairwise_stability": NaN,
+        "average_internal_stability": NaN,
+        "retained_for_downstream_models": false,
+        "assets": "WRXUSDT"
+      },
+      {
+        "cluster": 32,
+        "n_assets": 1,
+        "min_pairwise_stability": NaN,
+        "average_internal_stability": NaN,
+        "retained_for_downstream_models": false,
+        "assets": "STXUSDT"
+      }
+    ],
+    "tau_diagnostics": [
+      {
+        "tau": 0.5,
+        "distance_cut": 0.5,
+        "n_clusters": 32,
+        "cluster_size_distribution": "1, 1, 1, 1, 1, 1, 1, 1, 1, 3, 1, 1, 1, 1, 1, 2, 4, 1, 1, 1, 1, 2, 1, 3, 6, 12, 16, 1, 2, 4, 1, 1",
+        "n_retained_clusters": 5,
+        "retained_assets": 42,
+        "retained_cluster_size_distribution": "4, 6, 12, 16, 4",
+        "retained_average_stability_distribution": "0.645, 0.687, 0.768, 0.636, 0.665"
+      },
+      {
+        "tau": 0.55,
+        "distance_cut": 0.44999999999999996,
+        "n_clusters": 37,
+        "cluster_size_distribution": "1, 1, 1, 1, 1, 1, 1, 1, 1, 3, 1, 1, 1, 1, 1, 1, 1, 2, 2, 1, 1, 1, 1, 2, 1, 3, 5, 1, 12, 10, 2, 4, 1, 2, 4, 1, 1",
+        "n_retained_clusters": 5,
+        "retained_assets": 35,
+        "retained_cluster_size_distribution": "5, 12, 10, 4, 4",
+        "retained_average_stability_distribution": "0.736, 0.768, 0.718, 0.654, 0.665"
+      },
+      {
+        "tau": 0.6,
+        "distance_cut": 0.4,
+        "n_clusters": 44,
+        "cluster_size_distribution": "1, 1, 1, 1, 1, 1, 1, 1, 1, 2, 1, 1, 1, 1, 1, 1, 1, 1, 2, 2, 1, 1, 1, 1, 1, 1, 1, 2, 1, 5, 1, 10, 2, 2, 8, 2, 2, 2, 1, 2, 3, 1, 1, 1",
+        "n_retained_clusters": 3,
+        "retained_assets": 23,
+        "retained_cluster_size_distribution": "5, 10, 8",
+        "retained_average_stability_distribution": "0.736, 0.817, 0.759"
+      },
+      {
+        "tau": 0.65,
+        "distance_cut": 0.35,
+        "n_clusters": 47,
+        "cluster_size_distribution": "1, 1, 1, 1, 1, 1, 1, 1, 1, 2, 1, 1, 1, 1, 1, 1, 1, 1, 2, 2, 1, 1, 1, 1, 1, 1, 1, 2, 1, 3, 2, 1, 10, 2, 2, 7, 1, 2, 2, 2, 1, 2, 2, 1, 1, 1, 1",
+        "n_retained_clusters": 2,
+        "retained_assets": 17,
+        "retained_cluster_size_distribution": "10, 7",
+        "retained_average_stability_distribution": "0.817, 0.789"
+      },
+      {
+        "tau": 0.7,
+        "distance_cut": 0.30000000000000004,
+        "n_clusters": 54,
+        "cluster_size_distribution": "1, 1, 1, 1, 1, 1, 1, 1, 1, 2, 1, 1, 1, 1, 1, 1, 1, 1, 2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 3, 2, 1, 6, 4, 1, 1, 2, 6, 1, 1, 2, 2, 1, 1, 1, 1, 1, 2, 1, 1, 1, 1",
+        "n_retained_clusters": 3,
+        "retained_assets": 16,
+        "retained_cluster_size_distribution": "6, 4, 6",
+        "retained_average_stability_distribution": "0.875, 0.836, 0.819"
+      }
+    ]
+  },
+  "cointegration": {
+    "maxlags": 5,
+    "det_order": 0,
+    "max_pairs_per_cluster": null,
+    "max_pairs_per_asset": 1,
+    "train_end_position": 1171,
+    "candidate_pairs_tested": 213,
+    "cointegrated_pairs_found": 25,
+    "selected_pairs": 7
+  },
+  "execution": {
+    "enable_thread_pool": true,
+    "max_workers": 8,
+    "min_parallel_tasks": 4
+  },
+  "vecm": {
+    "maxlags": 5,
+    "coint_rank": 1,
+    "deterministic": "ci",
+    "rolling_window": 180,
+    "selection": {
+      "method": "expanding_window_cv_on_training_period",
+      "selection_metric": "rmse",
+      "best_candidate": "180_days",
+      "best_hyperparameters": {
+        "rolling_window": 180
+      },
+      "folds": [
+        {
+          "fold": 1,
+          "train_start_position": 0,
+          "train_end_position": 702,
+          "validation_start_position": 703,
+          "validation_end_position": 766
+        },
+        {
+          "fold": 2,
+          "train_start_position": 0,
+          "train_end_position": 765,
+          "validation_start_position": 766,
+          "validation_end_position": 829
+        },
+        {
+          "fold": 3,
+          "train_start_position": 0,
+          "train_end_position": 828,
+          "validation_start_position": 829,
+          "validation_end_position": 892
+        },
+        {
+          "fold": 4,
+          "train_start_position": 0,
+          "train_end_position": 891,
+          "validation_start_position": 892,
+          "validation_end_position": 955
+        },
+        {
+          "fold": 5,
+          "train_start_position": 0,
+          "train_end_position": 954,
+          "validation_start_position": 955,
+          "validation_end_position": 1018
+        },
+        {
+          "fold": 6,
+          "train_start_position": 0,
+          "train_end_position": 1017,
+          "validation_start_position": 1018,
+          "validation_end_position": 1081
+        },
+        {
+          "fold": 7,
+          "train_start_position": 0,
+          "train_end_position": 1080,
+          "validation_start_position": 1081,
+          "validation_end_position": 1144
+        },
+        {
+          "fold": 8,
+          "train_start_position": 0,
+          "train_end_position": 1143,
+          "validation_start_position": 1144,
+          "validation_end_position": 1171
+        }
+      ],
+      "mean_validation_metrics": [
+        {
+          "candidate": "180_days",
+          "rmse": 0.045513017810246734,
+          "mae": 0.031658253742511126
+        },
+        {
+          "candidate": "120_days",
+          "rmse": 0.046264977318007966,
+          "mae": 0.032283520186963933
+        },
+        {
+          "candidate": "90_days",
+          "rmse": 0.04759155734618184,
+          "mae": 0.03315903464812237
+        }
+      ]
+    }
+  },
+  "factor_model": {
+    "num_global_factors": 1,
+    "num_block_factors": 1,
+    "kalman_fit_iterations": 2500,
+    "kalman_update_iterations": 10,
+    "use_full_process_covariance": false,
+    "measurement_noise_scale": 0.01
+  },
+  "benchmarks": {
+    "arima_max_p": 4,
+    "arima_d": 0,
+    "arima_max_q": 2,
+    "var_minlags": 2,
+    "var_maxlags": 5
+  },
+  "split_summary": [
+    {
+      "split": "train",
+      "proportion_of_total": 0.8,
+      "price_observations": 1172,
+      "return_observations": 1171,
+      "assets": 79,
+      "first_date": "2020-06-05 03:00:00",
+      "last_date": "2023-08-20 03:00:00"
+    },
+    {
+      "split": "test",
+      "proportion_of_total": 0.2,
+      "price_observations": 293,
+      "return_observations": 292,
+      "assets": 79,
+      "first_date": "2023-08-21 03:00:00",
+      "last_date": "2024-06-08 03:00:00"
+    }
+  ]
+}
